@@ -76,6 +76,12 @@ export function Header({ searchQuery = '', onSearchChange }: HeaderProps) {
               Newsletter
             </a>
             <a
+              href="/work-with-me"
+              className="whitespace-nowrap rounded-md px-3 py-2 text-sm font-medium text-theme-text-secondary transition-colors hover:bg-theme-bg-secondary hover:text-theme-text-primary"
+            >
+              Work with me
+            </a>
+            <a
               href="/bio"
               className="ml-1 rounded-full border border-theme-accent-primary/50 px-4 py-2 text-sm font-semibold text-theme-accent-hover transition-colors hover:border-theme-accent-hover hover:bg-theme-accent-primary/10"
             >
@@ -127,7 +133,7 @@ export function Header({ searchQuery = '', onSearchChange }: HeaderProps) {
 
             {isMenuOpen && (
               <nav className="absolute right-0 top-full mt-3 w-56 overflow-hidden rounded-xl border border-theme-border-primary bg-theme-bg-secondary p-2 shadow-2xl shadow-black/30" aria-label="Mobile navigation">
-                {[...navigation, { href: '/bio', label: 'About' }].map((item) => (
+                {[...navigation, { href: '/work-with-me', label: 'Work with me' }, { href: '/bio', label: 'About' }].map((item) => (
                   <a key={item.href} href={item.href} className="block rounded-lg px-3 py-2.5 text-sm font-medium text-theme-text-secondary transition-colors hover:bg-theme-bg-tertiary hover:text-theme-text-primary">
                     {item.label}
                   </a>

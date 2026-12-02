@@ -12,12 +12,10 @@ export function BottomCTA() {
           I work with leaders building intelligent products, modern platforms, and high-performing engineering organizations.
         </p>
         <a
-          href="https://cal.com/anuradha"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/work-with-me"
           className="mt-7 inline-flex items-center justify-center rounded-full bg-theme-accent-primary px-6 py-3 text-sm font-semibold text-theme-bg-primary transition hover:-translate-y-0.5 hover:bg-theme-accent-hover"
         >
-          Schedule a conversation <span className="ml-2" aria-hidden="true">↗</span>
+          Work with me <span className="ml-2" aria-hidden="true">→</span>
         </a>
       </div>
     </section>

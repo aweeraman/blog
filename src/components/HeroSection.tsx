@@ -21,36 +21,36 @@ export function HeroSection() {
       </h1>
 
       <p className="font-editorial mt-6 max-w-2xl text-lg leading-relaxed text-theme-text-secondary sm:text-xl">
-        I design intelligent products, shape resilient software systems, and help engineering organizations turn ambitious ideas into durable outcomes.
+        I help founders and engineering leaders make the hard calls on architecture, platforms, and AI.
       </p>
 
       <div className="mt-8 flex flex-wrap items-center gap-3 sm:mt-10">
         <a
-          href="https://cal.com/anuradha"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/work-with-me"
           className="inline-flex items-center justify-center rounded-full bg-theme-accent-primary px-6 py-3 text-sm font-semibold text-theme-bg-primary shadow-lg shadow-theme-accent-primary/10 transition hover:-translate-y-0.5 hover:bg-theme-accent-hover"
         >
-          Schedule a conversation
-          <span className="ml-2" aria-hidden="true">↗</span>
+          Work with me
+          <span className="ml-2" aria-hidden="true">→</span>
         </a>
-        <button
-          type="button"
-          onClick={scrollToWriting}
+        <a
+          href="#writing"
+          onClick={(event) => {
+            event.preventDefault();
+            scrollToWriting();
+          }}
           className="inline-flex items-center justify-center rounded-full border border-theme-border-primary px-6 py-3 text-sm font-semibold text-theme-text-primary transition hover:border-theme-accent-primary/60 hover:bg-theme-bg-secondary"
         >
-          Explore my writing
+          Read my writing
           <span className="ml-2 text-theme-accent-hover" aria-hidden="true">↓</span>
-        </button>
-        <a
-          href="https://newsletter.anuradha.dev/subscription/form"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="px-3 py-3 text-sm font-semibold text-theme-text-tertiary transition-colors hover:text-theme-accent-hover"
-        >
-          Join the newsletter
         </a>
       </div>
+
+      <p className="mt-5 text-sm text-theme-text-tertiary">
+        Running a small business and wondering where to start with AI? Let's map out your first moves.{' '}
+        <a href="/work-with-me" className="font-semibold text-theme-accent-primary transition-colors hover:text-theme-accent-hover">
+          Book a free 30-minute Kickstart <span aria-hidden="true">→</span>
+        </a>
+      </p>
 
       <dl className="mt-12 grid grid-cols-2 gap-x-5 gap-y-7 border-t border-theme-border-secondary/80 pt-7 sm:grid-cols-3 sm:gap-x-8 lg:grid-cols-5">
         <div>

@@ -54,6 +54,22 @@ export default function Page() {
 
           <PostList posts={visiblePosts} currentPage={currentPage} totalPages={totalPages} />
         </div>
+
+        {!searchQuery && (
+          <section className="mt-12 flex flex-col items-start justify-between gap-5 rounded-2xl border border-theme-border-primary bg-theme-bg-secondary/40 px-6 py-7 sm:mt-16 sm:flex-row sm:items-center sm:px-8">
+            <p className="font-editorial text-lg leading-relaxed text-theme-text-primary sm:text-xl">
+              I write occasionally on AI, architecture and building things. Get the next one in your inbox.
+            </p>
+            <a
+              href="https://newsletter.anuradha.dev/subscription/form"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex flex-shrink-0 items-center justify-center rounded-full border border-theme-accent-primary/50 px-5 py-2.5 text-sm font-semibold text-theme-accent-hover transition-colors hover:border-theme-accent-hover hover:bg-theme-accent-primary/10"
+            >
+              Join the newsletter
+            </a>
+          </section>
+        )}
       </main>
 
       <BottomCTA />
